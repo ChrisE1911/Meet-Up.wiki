@@ -18,7 +18,7 @@ If there is something that is needed to be changed, the user can edit the group 
 
 If the user no longer has a use for that group, the group can be deleted as long as the user is the organizer of that group. The button will not show if the user is not the organizer of that group to ensure no groups get deleted that don't belong to the user.
 
-### Events
+* ### Events
 
 (C)reate an event
 
