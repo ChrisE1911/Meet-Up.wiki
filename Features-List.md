@@ -15,12 +15,18 @@ If there is something that is needed to be changed, the user can edit the group 
 
 ## (D)elete the group
 
-If the user no longer has a use for that group, the group can be deleted as long as the user is the organizer of that group. The button will not show if the user is not the organizer of that group to ensure no groups get deleted that don't belong to the user.
+If the user no longer has a use for that group, the group can be deleted as long as the user is the organizer of that group. The button will not show if the user is not the organizer of that group to ensure no groups are deleted that don't belong to the user.
 
 * ### Events
 
-(C)reate an event
+## (C)reate an event
 
-(R)ead the details of the event
+A user can create an event through a form as long as all inputs are valid
 
-(D)elete the event
+## (R)ead the details of the event
+
+Once the event is created, the user will be able to read and review all information that was inserted by the user on an event details page
+
+## (D)elete the event
+
+If the user no longer has a use for that event, cancellation, etc..., the event can be deleted as long as the event belongs to the group of that specific user and if the user is the organizer of the group hosting the event. The button will not show if the user is not the organizer of that group to ensure no events are deleted that don't belong to the user's group.
