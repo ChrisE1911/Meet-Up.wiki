@@ -1,6 +1,6 @@
 ### ***Features***
 
-### Groups
+* ### Groups
 
 ## (C)reate a group
 
