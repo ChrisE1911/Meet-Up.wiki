@@ -1,4 +1,3 @@
-## MeetUp Store Shape:
 
 ```js
 store = {
