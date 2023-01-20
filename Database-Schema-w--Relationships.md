@@ -1,0 +1,1 @@
+![db schema](meetup_dbdiagram.png)
