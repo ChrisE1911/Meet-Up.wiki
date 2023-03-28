@@ -30,3 +30,21 @@ Once the event is created, the user will be able to read and review all informat
 ## (D)elete the event
 
 If the user no longer has a use for that event, cancellation, etc..., the event can be deleted as long as the event belongs to the group of that specific user and if the user is the organizer of the group hosting the event. The button will not show if the user is not the organizer of that group to ensure no events are deleted that don't belong to the user's group.
+
+* ### User Profile
+
+## (C)reate a Profille
+
+A user can create create a profile upon sign up when landing on the splash page
+
+## (R)ead the details of their profile
+
+Once the profile is created, the user will be able to read and review all information that was inserted by the user on a user profile page
+
+## (U)pdate/edit the details of the user profile
+
+If there is something that is needed to be changed, the user can edit the profile page. A form will show similar to the create group/create event form that will have all current information populated. Once done, user can submit changes and it will show on the user profile page. 
+
+## (D)elete the group
+
+If the user decides that they no longer want an account associated with this website, they can delete their profile. Once clicking on the edit profile button, the user will see a delete account button which will allow the user to delete their account after a warning message pops up confirming the action. If the action is confirmed by the user, the account will be deleted and the website will redirect to the splash page
