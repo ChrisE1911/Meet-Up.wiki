@@ -48,3 +48,23 @@ If there is something that is needed to be changed, the user can edit the profil
 ## (D)elete the group
 
 If the user decides that they no longer want an account associated with this website, they can delete their profile. Once clicking on the edit profile button, the user will see a delete account button which will allow the user to delete their account after a warning message pops up confirming the action. If the action is confirmed by the user, the account will be deleted and the website will redirect to the splash page
+
+* ### Search
+
+## (C)reate a Search for Groups/Events
+
+A user can type into the search bar and search for groups and events that are present on the application
+
+## (R)ead the details of the search
+
+As the user is typing within the search. the user is able to see the results immediately and will be able to click on the group and event of their choice. Once event/group is clicked, the application will navigate to that site.
+
+## (U)pdate/edit the search input
+
+User will be able to change their input on demand while the search results update immediately to find what the user requests. 
+
+## (D)elete the search input
+
+User can click away from the input box and the information inside the search box will reset. User can also backspace and delete information and the search results will disappear.
+
+
